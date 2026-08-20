@@ -93,7 +93,7 @@ public class Main {
         char[] str = s.toCharArray();
         int left = 0;
         int right = s.length() - 1;
-        if (s.charAt(left).equals(s.charAt(right))) {
+        if (s.charAt(left)==(s.charAt(right))) {
             System.out.println("palindrome");
         } else {
             System.out.println("not a palindrome");
